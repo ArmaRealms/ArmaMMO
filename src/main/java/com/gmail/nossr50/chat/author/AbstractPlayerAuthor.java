@@ -4,7 +4,6 @@ import com.gmail.nossr50.datatypes.chat.ChatChannel;
 import com.gmail.nossr50.util.text.TextUtils;
 import com.google.common.base.Objects;
 import org.bukkit.entity.Player;
-import org.checkerframework.checker.nullness.qual.NonNull;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.HashMap;
@@ -104,7 +103,7 @@ public abstract class AbstractPlayerAuthor implements Author {
     }
 
     @Override
-    public @NonNull UUID uuid() {
+    public @NotNull UUID uuid() {
         return player.getUniqueId();
     }
 
